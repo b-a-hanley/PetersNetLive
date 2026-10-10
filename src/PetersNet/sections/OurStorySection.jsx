@@ -1,9 +1,9 @@
-import {  Divider, Img, Row, TextContent } from "../../components/Section";
+import {  Divider, Img, Row, TextContent, Page } from "../../components/Section";
 
 export default function OurStorySection() {
     return (
-        <>
-            <Divider>
+        <><Page>
+            
                 <Row >
                     <Img path="/public/assets/shared/Fishing-net.jpg"/>
                     <TextContent className="bg-section-background">
@@ -16,7 +16,8 @@ export default function OurStorySection() {
                         <p className="font-bold text-xl">• Mission focussed</p>
                     </TextContent>
                 </Row>
-            </Divider>
+            
+            </Page>
         </>
     );
 }

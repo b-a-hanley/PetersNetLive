@@ -25,31 +25,71 @@ export function CallToActionButton({link, text}) {
     { text: "PDF CV", path: "/cv.pdf" }
   ]}
 */
-export function ButtonGroup({text = "More", buttonArray}) {
-  return (
-    <>
-      <p className="mt-2 py-4 text-xl sm:text-2xl font-bold tracking-tight text-colour">
-        {text}
-      </p>
+export function ButtonGroup({text = "More", buttonArray, orientation="flex"}) {
+  if (orientation=="flex") {
+    return (
+      <>
+        <p className="mt-2 py-4 text-xl sm:text-2xl font-bold tracking-tight text-colour">
+          {text}
+        </p>
 
-      <div className="flex flex-col sm:flex-row gap-2 w-full">
-        {buttonArray.map((btn, index) => (
-          <a
-            key={index}
-            href={btn.path}
-            className={`
-              flex-1 text-center px-2 py-2 text-sm font-medium bg-action hover:bg-action
-              ${index === 0 ? "rounded-t-lg sm:rounded-l-lg sm:rounded-tr-none sm:rounded-br-none" : ""}
-              ${index === buttonArray.length - 1 ? "rounded-b-lg sm:rounded-r-lg sm:rounded-tl-none sm:rounded-bl-none" : ""}
-              ${index !== 0 && index !== buttonArray.length - 1 ? "rounded-none" : ""}
-            `}
-          >
-            {btn.text}
-          </a>
-        ))}
-      </div>
-    </>
-  );
+        <div className="flex flex-col sm:flex-row gap-2 w-full">
+          {buttonArray.map((btn, index) => (
+            <a
+              key={index}
+              href={btn.path}
+              onClick={btn.onClick} 
+              className={`
+                ${
+                  btn.active
+                    ? "bg-primary text-black"
+                    : "bg-white text-black hover:bg-zinc-100"
+                }
+                flex-1 text-center px-2 py-2 text-sm font-medium bg-action hover:bg-action
+                ${index === 0 ? "rounded-t-lg sm:rounded-l-lg sm:rounded-tr-none sm:rounded-br-none" : ""}
+                ${index === buttonArray.length - 1 ? "rounded-b-lg sm:rounded-r-lg sm:rounded-tl-none sm:rounded-bl-none" : ""}
+                ${index !== 0 && index !== buttonArray.length - 1 ? "rounded-none" : ""}
+              `}
+            >
+              {btn.text}
+            </a>
+          ))}
+        </div>
+      </>
+    );
+  }
+  else if (orientation=="horizontal") {
+    return (
+      <>
+        <p className="md:mt-2 sm:mt-0 md:py-4 sm:py-0 text-xl sm:text-2xl font-bold tracking-tight text-colour">
+          {text}
+        </p>
+
+        <div className="flex flex-row gap-2 w-full">
+          {buttonArray.map((btn, index) => (
+            <a
+              key={index}
+              href={btn.path}
+              onClick={btn.onClick} 
+              className={`
+                flex-1 text-center px-2 py-2 text-sm font-medium transition
+                ${
+                  btn.active
+                    ? "bg-primary text-black"
+                    : "bg-white text-black hover:bg-zinc-100"
+                }
+                ${index === 0 ? "rounded-l-lg" : ""}
+                ${index === buttonArray.length - 1 ? "rounded-r-lg" : ""}
+              `}
+            >
+              {btn.text}
+            </a>
+          ))}
+        </div>
+      </>
+    );
+  }
+
 }
 
 /* 
@@ -76,5 +116,49 @@ export function FooterButtons({buttonArray}) {
         ))}
       </div>
     </>
+  );
+}
+
+// buttonArray = {[
+//   {
+//     path: "/st-marys/media/psalm-45",
+//     title: "The Upside Down Kingdom of God",
+//     text: `The series explores how God’s kingdom reverses normal expectations, where the servant becomes the one truly exalted.
+// It calls believers to live this “upside down” way—rejecting status and choosing humility, obedience, and service like Jesus.`,
+//     imagePath: "/Church1.png",
+//   },
+//   {
+//     path: "/st-marys/media/psalm-45",
+//     title: "Easter series",
+//     text: `This sermon series explores what it means to walk closer to God in everyday life, moving from understanding that life happens, to learning to be guided by the Holy Spirit. It then calls us into intentional spiritual discipline and solitude, where we are shaped into the life God has planned for us.`,
+//     imagePath: "/Church2.png",
+//   },
+//   {
+//     path: "/st-marys/media/psalm-45",
+//     title: "The Golden Triangle",
+//     text: `The “golden triangle” from Dallas Willard shows how real spiritual change happens. We are transformed through trials (James 1), life in the Spirit (Galatians 5), and intentional disciplines (Colossians 3). All three work together to form Christlike character.`,
+//     imagePath: "/Church3.png",
+//   },
+// ]}
+export function VideoButtons({buttonArray}) {
+  return (
+    <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch mt-12 px-6">
+      {buttonArray.map((item, index) => (
+        <div
+          key={index}
+          className="flex p-10 bg-white ring-button flex-col shadow-xl justify-center rounded-lg md:justify-start"
+        >
+          <a href={item.path}>
+            <img src={item.imagePath} alt={item.title} />
+            <p className="mt-2 text-2xl font-bold tracking-tight sm:text-3xl">
+              {item.title}
+            </p>
+            <p className="mt-6 text-lg leading-8">
+              {item.text}
+            </p>
+          </a>
+        </div>
+      ))}
+    </div>
   );
 }

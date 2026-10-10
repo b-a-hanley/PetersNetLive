@@ -1,19 +1,19 @@
 import PetersNet from "./PetersNet/Config";
-import Demo from "./Demo/Config";
 import CourtFrog from "./CourtFrog/Config";
-import StChads from "./StChads/Config";
-import PortsmouthMethodist from "./PortsmouthMethodist/Config";
+import PortsMethodist from "./PortsMethodist/Config";
+import StGreggs from "./StGreggs/Config";
+import FarehamMethodist from "./FarehamMethodist/Config";
+import Chase from "./Chase/Config";
 
 export default function App() {
   const subdomain = window.location.host.split('.')[0];
 
   switch (subdomain) {
-    case "demo": return <Demo />;
     case "courtfrog": return <CourtFrog />;
-    case "stdavids": return <StDavids />;
-    case "stjohns": return <StJohns />;
-    case "stchads": return <StChads />;
-    case "portsmethodist": return <PortsmouthMethodist />;
+    case "portsmethodist": return <PortsMethodist />;
+    case "stgreggs": return <StGreggs />;
+    case "farehammethodist": return <FarehamMethodist />;    
+    case "chase": return <Chase />;
     default: return <PetersNet />;
   }
 }

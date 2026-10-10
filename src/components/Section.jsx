@@ -4,7 +4,7 @@ import { ButtonGroup } from "./Button";
 
 export function Page({children}) {
   return (
-    <div className="bg-section-background shadow-xl justify-center mx-6 my-6 rounded-xl sm:py-32">
+    <div className="bg-section-background min-h-96 shadow-xl justify-center mx-3 my-3 rounded-xl py-9">
         {children}
     </div>
   );
@@ -12,7 +12,7 @@ export function Page({children}) {
 
 export function Row({children, cols=2}) {
   return (
-    <div className={"grid grid-cols-1 gap-8 items-center py-12 px-6 md:grid-cols-"+cols}>
+    <div className={"grid grid-cols-1 gap-8 items-center py-6 px-6 md:grid-cols-"+cols}>
       {children}
     </div>
   );

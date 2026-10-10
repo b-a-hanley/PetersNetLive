@@ -1,7 +1,7 @@
-export function Bannr({churchName, children }) {
+export function DefaultBanner({churchName, children }) {
   return (
-    <div className="text-center px-6 py-6">
-      <h1 className="text-base font-semibold leading-7 text-primary">{churchName}</h1>
+    <div className="text-center px-6 pb-9">
+      <h1 className="text-base font-semibold text-primary">{churchName}</h1>
       <p className="mt-2 text-4xl font-bold tracking-tight text-colour sm:text-5xl">{children}</p>
     </div>
   );
