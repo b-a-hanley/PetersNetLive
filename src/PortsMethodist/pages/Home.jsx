@@ -12,7 +12,7 @@ export default function Home() {
           </p>
           <Divider>
               <row>
-                <Image 
+                <Image  
                   path="Chatting.jpg"
                   className="w-full md:w-1/2 rounded-lg object-cover"
                 /> 
