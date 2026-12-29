@@ -15,17 +15,17 @@ import UpsideDownKingdom from "./pages/WalkingCloser";
 import Calendar from "./pages/Calendar";
 import EventAdd from "./pages/EventAdd";
 
-export const churchName = "Portsmouth Methodist";
+export const churchName = "StarterDemo";
 export const email = "benhanley321@gmail.com";
 export const telephone = "07445535292";
-export const colour = "Frog";
-export const ImgPath = "/assets/PortsMethodist/";
+export const colour = "Blue";
+export const ImgPath = "/assets/Starter/";
 
-export default function PortsMethodist() {
+export default function Starter() {
   return (
     <Router> 
       <head>
-        <title>Portsmouth Methodist Church</title>
+        <title>{churchName}</title>
         <meta
           name="description"
           content="Affordable church website design and Christian web development - Mobile-friendly sites built to support ministries and grow God's Kingdom. "
@@ -38,22 +38,8 @@ export default function PortsMethodist() {
       </head>
       <Header
         buttonArray={[
-          {
-            text: "About",
-            children: [
-              { text: "Our Story", path: "/our-story" },
-              { text: "Our Vision", path: "/our-vision" },
-              { text: "Our Team", path: "/our-team" },
-            ],
-          },
-          {
-            text: "Events",
-            children: [
-              { text: "Sundays", path: "/sundays" },
-              { text: "Toddlers", path: "/toddlers" },
-              { text: "Lunch", path: "/lunch" },
-            ],
-          }, 
+          { text: "Our Story", path: "/our-story" }, 
+          { text: "Our Team", path: "/our-team" },
           { text: "Calendar", path: "/calendar" },
           { text: "Bookings", path: "/bookings" }, 
           { text: "Live Streams", path: "/online" },

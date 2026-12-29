@@ -1,4 +1,5 @@
 import PetersNet from "./PetersNet/Config";
+import Starter from "./Starter/Config"
 
 export default function App() {
   const subdomain = window.location.host.split('.')[0];
