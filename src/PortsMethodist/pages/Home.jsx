@@ -1,6 +1,6 @@
 
 import { Divider, Hero, HeroDiv, TextContent, Row } from "../../components/Section";
-import PortsmouthMethodist from "../../../public/assets/PortsMethodist/PortsmouthMethodist.jpg"; 
+import PortsmouthMethodist from "/assets/PortsMethodist/PortsmouthMethodist.jpg"; 
 import { Image } from "../sections/Image";
 
 export default function Home() {

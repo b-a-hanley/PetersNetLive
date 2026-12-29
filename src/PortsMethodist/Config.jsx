@@ -19,7 +19,7 @@ export const churchName = "Portsmouth Methodist";
 export const email = "benhanley321@gmail.com";
 export const telephone = "07445535292";
 export const colour = "Frog";
-export const ImgPath = "../../../public/assets/PortsMethodist/";
+export const ImgPath = "/assets/PortsMethodist/";
 
 export default function PortsMethodist() {
   return (

@@ -89,7 +89,7 @@ export default function BenHanley() {
       <Banner>Our Team</Banner>
       <Divider>
           <Row>
-            <Img path="/public/assets/shared/Ben.jpg" />
+            <Img path="/assets/shared/Ben.jpg" />
             <TextContent>
               <h3 className="text-3xl sm:text-4xl font-bold tracking-tight text-colour">
                 Ben Hanley

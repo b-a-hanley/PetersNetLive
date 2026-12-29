@@ -1,6 +1,6 @@
 import { useState } from "react";
-import Logo from "../../../public/assets/PortsMethodist/Logo.png";
-import LogoBlue from "../../../public/assets/PortsMethodist/Logo-blue.png";
+import Logo from "/assets/PortsMethodist/Logo.png";
+import LogoBlue from "/assets/PortsMethodist/Logo-blue.png";
 import { churchName, colour } from "../Config";
 
 export default function Header({ buttonArray = [] }) {

@@ -9,7 +9,7 @@ export default function ContactUs() {
       <Banner>Contact Us</Banner>
 
       <Row>
-        <Img path="/public/assets/shared/Fishing-net.jpg" />
+        <Img path="/assets/shared/Fishing-net.jpg" />
 
         <TextContent>
           We would love to hear from you! You can reach us by Email, to arrange an in-person or online meeting as we like to get to know the churches we work with. 

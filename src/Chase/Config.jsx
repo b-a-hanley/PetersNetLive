@@ -20,7 +20,7 @@ export const churchName = "Chase Church";
 export const email = "benhanley321@gmail.com";
 export const telephone = "07445535292";
 export const colour = "BabyBlue";
-export const ImgPath = "../../../public/assets/PortsMethodist/";
+export const ImgPath = "/assets/PortsMethodist/";
 
 export default function Chase() {
   return (

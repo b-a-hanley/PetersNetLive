@@ -1,6 +1,6 @@
 import { useState } from "react";
-import LogoBrownAlt from "../../public/assets/shared/Logo-brown-alt.png";
-import LogoBrown from "../../public/assets/shared/Logo-brown.png";
+import LogoBrownAlt from "/assets/shared/Logo-brown-alt.png";
+import LogoBrown from "/assets/shared/Logo-brown.png";
 import { churchName, colour } from "./Config";
 
 export default function Header() {

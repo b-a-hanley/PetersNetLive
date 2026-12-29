@@ -1,6 +1,6 @@
 import { useState } from "react";
-import Logo from "../../../public/assets/FarehamMethodist/Logo.png";
-import LogoBlue from "../../../public/assets/FarehamMethodist/Logo.png";
+import Logo from "/assets/FarehamMethodist/Logo.png";
+import LogoBlue from "/assets/FarehamMethodist/Logo.png";
 import { churchName, colour } from "../Config";
 
 function MenuItem({ item, level = 0 }) {

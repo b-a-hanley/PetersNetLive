@@ -20,7 +20,7 @@ export const churchName = "F";
 export const email = "benhanley321@gmail.com";
 export const telephone = "07445535292";
 export const colour = "Green";
-export const ImgPath = "../../../public/assets/FarehamMethodist/";
+export const ImgPath = "/assets/FarehamMethodist/";
 
 export default function StPeterStPaulFareham() {
   return (
