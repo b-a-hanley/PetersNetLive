@@ -5,7 +5,7 @@ export default function OurStorySection() {
         <><Page>
             
                 <Row >
-                    <Img path="/public/assets/shared/Fishing-net.jpg"/>
+                    <Img path="/assets/shared/Fishing-net.jpg"/>
                     <TextContent className="bg-section-background">
                         <p className="mt-6 text-xl leading-8 text-colour">
                             Born in Portsmouth, Ben, had a natural effinity with technology. At the age of 11 he built an elaborate powerpoint game until he was told of programming. Ben with his new found love went to university to achieve a computer science degree. Having a passion in faith and cultivated experience in software, Ben saw a opportunity to craft bespoke church websites.</p>

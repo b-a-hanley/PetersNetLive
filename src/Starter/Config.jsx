@@ -38,13 +38,8 @@ export default function Starter() {
       </head>
       <Header
         buttonArray={[
-          { text: "Our Story", path: "/our-story" }, 
           { text: "Our Team", path: "/our-team" },
-          { text: "Calendar", path: "/calendar" },
-          { text: "Bookings", path: "/bookings" }, 
-          { text: "Live Streams", path: "/online" },
-          { text: "PetersNet", path: "saintpetersnet.uk" }, 
-          { text: "Contact Us", path: "/contact-us", cta: true }
+          { text: "Our Story", path: "/our-story", cta: true }
         ]}
       />
       <main className="flex-grow">
