@@ -1,11 +1,12 @@
 import { altFromPath } from "../automation/Config";
+import { Link } from "react-router-dom";
 
 export function TabletButton({path, children}) {
   return (
     <div className="flex p-10 bg-white ring-button flex-col justify-center rounded-lg md:justify-start">
-      <a href={path}>
+      <Link href={path}>
           {children}
-      </a>
+      </Link>
     </div>
   );
 }
@@ -67,7 +68,7 @@ export function PriceCard() {
         <div className="mt-auto">
             <p className="mb-2 text-colour">One-off setup cost: <span className="font-semibold">£500</span></p>
             <p className="mb-6 text-colour">Modifications: <span className="font-semibold">£35/hour</span></p>
-            <a href="/enterprise" className="block text-center bg-action text-white font-medium rounded-lg py-3 hover:opacity-90 transition-opacity">Get Started</a>
+            <Link href="/enterprise" className="block text-center bg-action text-white font-medium rounded-lg py-3 hover:opacity-90 transition-opacity">Get Started</Link>
         </div>
     </div>
 }

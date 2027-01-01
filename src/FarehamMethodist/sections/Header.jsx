@@ -10,7 +10,7 @@ function MenuItem({ item, level = 0 }) {
 
   return (
     <li className="relative group">
-      <a
+      <Link
         href={item.path || "#"}
         onClick={(e) => {
           if (hasChildren) {
@@ -34,7 +34,7 @@ function MenuItem({ item, level = 0 }) {
             </span>
           )}
         </div>
-      </a>
+      </Link>
 
       {hasChildren && (
         <>
@@ -128,7 +128,7 @@ export default function Header({ buttonArray = [] }) {
         <div className="md:px-15 p-2 max-w-screen-xl flex flex-wrap items-center justify-between mx-auto">
 
           {/* Logo */}
-          <a
+          <Link
             href="/"
             className="flex items-center space-x-3 rtl:space-x-reverse group"
           >
@@ -149,7 +149,7 @@ export default function Header({ buttonArray = [] }) {
             <span className="self-center text-xl md:text-2xl font-semibold text-white group-hover:text-primary">
               {churchName}
             </span>
-          </a>
+          </Link>
 
           {/* Mobile toggle */}
           <button

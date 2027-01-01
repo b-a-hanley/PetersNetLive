@@ -17,12 +17,12 @@ export default function ContactUs() {
           
           
           <div className="flex w-full gap-1">
-            <a
+            <Link
               href="mailto:benhanley321@gmail.com"
               className="flex-1 text-center px-2 py-2 text-sm font-medium bg-action shadow-lg hover:bg-action rounded-lg"
             >
               Contact us
-            </a>
+            </Link>
           </div>
 
           <Address

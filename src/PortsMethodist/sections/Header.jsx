@@ -2,6 +2,7 @@ import { useState } from "react";
 import Logo from "/assets/PortsMethodist/Logo.png";
 import LogoBlue from "/assets/PortsMethodist/Logo-blue.png";
 import { churchName, colour } from "../Config";
+import { Link } from "react-router-dom";
 
 export default function Header({ buttonArray = [] }) {
   const [isOpen, setIsOpen] = useState(false);   // menu
@@ -24,7 +25,7 @@ export default function Header({ buttonArray = [] }) {
         <div className="md:px-15 p-2 not-odd:max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-">
 
           {/* Logo */}
-          <a href="/" className="flex items-center space-x-3 rtl:space-x-reverse group"> 
+          <Link href="/" className="flex items-center space-x-3 rtl:space-x-reverse group"> 
               <div className="relative py-2 pb-2 w-10 h-12">
               <img
                 src={Logo}
@@ -41,7 +42,7 @@ export default function Header({ buttonArray = [] }) {
             <span className="self-center text-xl md:text-2xl font-semibold text-white group-hover:text-primary">
               {churchName}
             </span>
-          </a>
+          </Link>
 
           {/* Mobile toggle */}
           <button
@@ -66,7 +67,7 @@ export default function Header({ buttonArray = [] }) {
               {buttonArray.map((item, index) => (
               <li key={index} className="relative group"> 
                 {/* Main link */}
-                <a
+                <Link
                   href={item.path || "#"}
                   onClick={(e) => {
                     if (item.children) {
@@ -81,7 +82,7 @@ export default function Header({ buttonArray = [] }) {
                   }
                 >
                   {item.text}
-                </a>
+                </Link>
 
                 {/* Sub nav */}
                 {item.children && (
@@ -94,12 +95,12 @@ export default function Header({ buttonArray = [] }) {
                   >
                     {item.children.map((subItem, subIndex) => (
                       <li key={subIndex}>
-                        <a
+                        <Link
                           href={subItem.path}
                           className="block px-4 py-2 text-black hover:bg-gray-100"
                         >
                           {subItem.text}
-                        </a>
+                        </Link>
                       </li>
                     ))}
                   </ul>
@@ -110,12 +111,12 @@ export default function Header({ buttonArray = [] }) {
                   <ul className="hidden md:absolute md:left-0 md:mt-1 md:block md:opacity-0 md:group-hover:opacity-100 md:group-hover:visible md:invisible bg-white shadow-lg rounded-md min-w-[160px] z-50 transition-all duration-200">
                     {item.children.map((subItem, subIndex) => (
                       <li key={subIndex}>
-                        <a
+                        <Link
                           href={subItem.path}
                           className="block px-4 py-2 text-black hover:bg-gray-100"
                         >
                           {subItem.text}
-                        </a>
+                        </Link>
                       </li>
                     ))}
                   </ul>

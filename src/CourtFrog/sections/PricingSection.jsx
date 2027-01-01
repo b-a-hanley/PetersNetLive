@@ -1,5 +1,6 @@
 import { Page } from "../../components/Section";
 import { AltBanner } from "../../components/Text";
+import { Link } from "react-router-dom";
 
 
 export default function PricingSection() {
@@ -53,7 +54,7 @@ export default function PricingSection() {
                         <div className="mt-auto">
                             <p className="mb-2 text-colour">One-off setup cost: <span className="font-semibold">£80</span></p>
                             <p className="mb-6 text-colour">Modifications: <span className="font-semibold">£20/hour</span></p>
-                            <a href="/starter" className="block text-center bg-action text-white font-medium rounded-lg py-3 hover:opacity-90 transition-opacity">Get Started</a>
+                            <Link href="/starter" className="block text-center bg-action text-white font-medium rounded-lg py-3 hover:opacity-90 transition-opacity">Get Started</Link>
                         </div>
                     </div>
 
@@ -114,7 +115,7 @@ export default function PricingSection() {
                         <div className="mt-auto">
                             <p className="text-colour mb-2">One-off setup cost: <span className="font-semibold">£100</span></p>
                             <p className="text-colour mb-6">Modifications: <span className="font-semibold">£20/hour</span></p>
-                            <a href="/premium" className="block text-center bg-action text-white font-medium rounded-lg py-3 hover:opacity-90 transition-opacity">Get Started</a>
+                            <Link href="/premium" className="block text-center bg-action text-white font-medium rounded-lg py-3 hover:opacity-90 transition-opacity">Get Started</Link>
                         </div>
                     </div>
 
@@ -175,7 +176,7 @@ export default function PricingSection() {
                         <div className="mt-auto">
                             <p className="mb-2 text-colour">One-off setup cost: <span className="font-semibold">£500</span></p>
                             <p className="mb-6 text-colour">Modifications: <span className="font-semibold">£35/hour</span></p>
-                            <a href="/enterprise" className="block text-center bg-action text-white font-medium rounded-lg py-3 hover:opacity-90 transition-opacity">Get Started</a>
+                            <Link href="/enterprise" className="block text-center bg-action text-white font-medium rounded-lg py-3 hover:opacity-90 transition-opacity">Get Started</Link>
                         </div>
                     </div>
                 </div>

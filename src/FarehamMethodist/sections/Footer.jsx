@@ -1,4 +1,5 @@
 import { churchName, email, telephone } from "../Config";
+import { Link } from "react-router-dom";
 
 export default function Footer({ buttonArray = [] }) {
   return (
@@ -7,14 +8,14 @@ export default function Footer({ buttonArray = [] }) {
         
         {/* Brand */}
         <div className="sm:flex sm:items-center sm:justify-between">
-          <a
+          <Link
             href="/"
             className="flex items-center mb-4 sm:mb-0 space-x-3 rtl:space-x-reverse"
           >
             <span className="self-center text-2xl text-nav font-semibold whitespace-nowrap">
               {churchName}
             </span>
-          </a>
+          </Link>
         </div>
 
         {/* Dynamic nav */}
@@ -22,12 +23,12 @@ export default function Footer({ buttonArray = [] }) {
           <ul className="grid grid-cols-2 gap-4 md:flex md:flex-wrap md:justify-center md:space-x-8">
             {buttonArray.map((item, index) => (
               <li key={index}>
-                <a
+                <Link
                   href={item.path}
                   className="block px-2 py-1 text-sm text-nav hover:text-primary"
                 >
                   {item.text}
-                </a>
+                </Link>
               </li>
             ))}
           </ul>
@@ -39,12 +40,12 @@ export default function Footer({ buttonArray = [] }) {
         <div className="text-center space-y-1">
           <span className="block text-gray text-sm">{telephone}</span>
 
-          <a
+          <Link
             href={`mailto:${email}`}
             className="block text-gray text-sm text-nav hover:text-primary"
           >
             {email}
-          </a>
+          </Link>
 
           <span className="block text-sm text-gray">
             © {churchName}. All Rights Reserved.

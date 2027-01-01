@@ -1,18 +1,20 @@
+import { Link } from "react-router-dom";
+
 export function RingButton({link, text}) {
   return (
-    <a href={link}>
+    <Link href={link}>
       <div className="rounded-3xl mx-6 p-8 ring-1 ring-button transition">
         <h3 className="text-lg font-semibold leading-8">{text}</h3>
       </div>
-    </a>
+    </Link>
   );
 }
 
 export function CallToActionButton({link, text}) {
   return (
-    <a href={link} className="block px-4 py-2 bg-action rounded-lg shadow-2xl text-white hover:bg-action/80">
+    <Link href={link} className="block px-4 py-2 bg-action rounded-lg shadow-2xl text-white hover:bg-action/80">
         {text}
-    </a>
+    </Link>
   );
 }
 
@@ -35,7 +37,7 @@ export function ButtonGroup({text = "More", buttonArray, orientation="flex"}) {
 
         <div className="flex flex-col sm:flex-row gap-2 w-full">
           {buttonArray.map((btn, index) => (
-            <a
+            <Link
               key={index}
               href={btn.path}
               onClick={btn.onClick} 
@@ -52,7 +54,7 @@ export function ButtonGroup({text = "More", buttonArray, orientation="flex"}) {
               `}
             >
               {btn.text}
-            </a>
+            </Link>
           ))}
         </div>
       </>
@@ -67,7 +69,7 @@ export function ButtonGroup({text = "More", buttonArray, orientation="flex"}) {
 
         <div className="flex flex-row gap-2 w-full">
           {buttonArray.map((btn, index) => (
-            <a
+            <Link
               key={index}
               href={btn.path}
               onClick={btn.onClick} 
@@ -83,7 +85,7 @@ export function ButtonGroup({text = "More", buttonArray, orientation="flex"}) {
               `}
             >
               {btn.text}
-            </a>
+            </Link>
           ))}
         </div>
       </>
@@ -108,11 +110,11 @@ export function FooterButtons({buttonArray}) {
       </div>
       <div className="mt-6 grid md:grid-cols-2 gap-4">
         {buttonArray.map((btn) => (
-          <a href={btn.path}>
+          <Link href={btn.path}>
             <div className="rounded-3xl mx-6 p-8 ring-1 ring-button transition">
               <h3 className="text-lg font-semibold leading-8">{btn.text}</h3>
             </div>
-          </a>
+          </Link>
         ))}
       </div>
     </>
@@ -148,7 +150,7 @@ export function VideoButtons({buttonArray}) {
           key={index}
           className="flex p-10 bg-white ring-button flex-col shadow-xl justify-center rounded-lg md:justify-start"
         >
-          <a href={item.path}>
+          <Link href={item.path}>
             <img src={item.imagePath} alt={item.title} />
             <p className="mt-2 text-2xl font-bold tracking-tight sm:text-3xl">
               {item.title}
@@ -156,7 +158,7 @@ export function VideoButtons({buttonArray}) {
             <p className="mt-6 text-lg leading-8">
               {item.text}
             </p>
-          </a>
+          </Link>
         </div>
       ))}
     </div>

@@ -2,6 +2,7 @@ import { TextContent, Page, GoogleMap, Img, Row } from "../components/Section";
 import { FooterButtons } from "../components/Button";
 import { Address } from "../components/Text";
 import Banner from "./sections/Banner";
+import { Link } from "react-router-dom";
 
 export default function ContactUs() {
   return (
@@ -17,12 +18,12 @@ export default function ContactUs() {
           
           
           <div className="flex w-full gap-1">
-            <a
+            <Link
               href="mailto:benhanley321@gmail.com"
               className="flex-1 text-center px-2 py-2 text-sm font-medium bg-action shadow-lg hover:bg-action rounded-lg"
             >
               Contact us
-            </a>
+            </Link>
           </div>
 
           <Address
