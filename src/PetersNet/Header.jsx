@@ -23,7 +23,7 @@ export default function Header() {
         <link rel="icon" type="image/x-icon" href="/public/assets/Logo-brown-flav.ico"></link>
         <div className="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-3">
           {/* Logo */}
-          <a href="/" className="flex items-center space-x-3 rtl:space-x-reverse group">
+          <link href="/" className="flex items-center space-x-3 rtl:space-x-reverse group">
             <div className="relative w-12 h-12">
               <img
                 src={LogoBrown}
@@ -37,7 +37,7 @@ export default function Header() {
               />
             </div>
             <span className="self-center text-2xl font-semibold">{churchName}</span>
-          </a>
+          </link>
           
           {/* Mobile hamburger */}
           <button
@@ -59,17 +59,17 @@ export default function Header() {
           {/* Menu */}
           <div className={`${isOpen ? "" : "hidden"} w-full md:flex md:w-auto`} id="mobile-menu">
             <ul className="font-medium flex flex-col md:flex-row md:space-x-8 mt-4 md:mt-0">
-              <li><a href="our-story" className="block px-4 py-2 text-nav hover:text-primary">Our Story</a></li>
-              <li><a href="ben-hanley" className="block px-4 py-2 text-nav hover:text-primary">Our Team</a></li>
-              <li><a href="pricing" className="block px-4 py-2 text-nav hover:text-primary">Pricing</a></li> 
-              <li><a href="demo" className="block px-4 nav py-2 hover:text-primary">Demo</a></li>
+              <li><link href="our-story" className="block px-4 py-2 text-nav hover:text-primary">Our Story</link></li>
+              <li><link href="ben-hanley" className="block px-4 py-2 text-nav hover:text-primary">Our Team</link></li>
+              <li><link href="pricing" className="block px-4 py-2 text-nav hover:text-primary">Pricing</link></li> 
+              <li><link href="demo" className="block px-4 nav py-2 hover:text-primary">Demo</link></li>
               <li>
-                <a
+                <link
                   href="contact-us"
                   className="block px-4 py-2 bg-action nav rounded-lg shadow-lg text-white hover:bg-action/80"
                 >
                   Contact Us
-                </a>
+                </link>
               </li>
             </ul>
           </div>
