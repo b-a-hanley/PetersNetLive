@@ -2,7 +2,7 @@ import { useState } from "react";
 import LogoBrownAlt from "/assets/shared/Logo-brown-alt.png";
 import LogoBrown from "/assets/shared/Logo-brown.png";
 import { churchName, colour } from "./Config";
-
+import { Link } from "react-router-dom";
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
 
@@ -16,14 +16,14 @@ export default function Header() {
         />
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <link rel="icon" type="image/x-icon" href="/public/assets/Logo-brown-flav.png" />
+        <Link rel="icon" type="image/x-icon" href="/public/assets/Logo-brown-flav.png" />
       </head>
-      <link rel="stylesheet" href={`/assets/css/${colour}.css`} />
+      <Link rel="stylesheet" href={`/assets/css/${colour}.css`} />
       <nav className="nav">
-        <link rel="icon" type="image/x-icon" href="/public/assets/Logo-brown-flav.ico"></link>
+        <Link rel="icon" type="image/x-icon" href="/public/assets/Logo-brown-flav.ico"></Link>
         <div className="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-3">
           {/* Logo */}
-          <link href="/" className="flex items-center space-x-3 rtl:space-x-reverse group">
+          <Link href="/" className="flex items-center space-x-3 rtl:space-x-reverse group">
             <div className="relative w-12 h-12">
               <img
                 src={LogoBrown}
@@ -37,7 +37,7 @@ export default function Header() {
               />
             </div>
             <span className="self-center text-2xl font-semibold">{churchName}</span>
-          </link>
+          </Link>
           
           {/* Mobile hamburger */}
           <button
@@ -59,10 +59,10 @@ export default function Header() {
           {/* Menu */}
           <div className={`${isOpen ? "" : "hidden"} w-full md:flex md:w-auto`} id="mobile-menu">
             <ul className="font-medium flex flex-col md:flex-row md:space-x-8 mt-4 md:mt-0">
-              <li><link href="our-story" className="block px-4 py-2 text-nav hover:text-primary">Our Story</link></li>
-              <li><link href="ben-hanley" className="block px-4 py-2 text-nav hover:text-primary">Our Team</link></li>
-              <li><link href="pricing" className="block px-4 py-2 text-nav hover:text-primary">Pricing</link></li> 
-              <li><link href="demo" className="block px-4 nav py-2 hover:text-primary">Demo</link></li>
+              <li><Link href="our-story" className="block px-4 py-2 text-nav hover:text-primary">Our Story</Link></li>
+              <li><Link href="ben-hanley" className="block px-4 py-2 text-nav hover:text-primary">Our Team</Link></li>
+              <li><Link href="pricing" className="block px-4 py-2 text-nav hover:text-primary">Pricing</Link></li> 
+              <li><Link href="demo" className="block px-4 nav py-2 hover:text-primary">Demo</Link></li>
               <li>
                 <link
                   href="contact-us"
