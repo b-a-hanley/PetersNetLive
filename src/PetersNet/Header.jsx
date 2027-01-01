@@ -18,7 +18,7 @@ export default function Header() {
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <link rel="icon" type="image/x-icon" href="/public/assets/Logo-brown-flav.png" />
       </head>
-      <link rel="stylesheet" href={"/assets/css/"+colour+".css"}/>
+      <link rel="stylesheet" href={`/public/assets/css/${colour}.css`} />
       <nav className="nav">
         <link rel="icon" type="image/x-icon" href="/public/assets/Logo-brown-flav.ico"></link>
         <div className="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-3">
