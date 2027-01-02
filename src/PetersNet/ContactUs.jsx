@@ -2,6 +2,7 @@ import { TextContent, Page, GoogleMap, Img, Row } from "../components/Section";
 import { FooterButtons } from "../components/Button";
 import { Address } from "../components/Text";
 import { Banner } from "./sections/Banner";
+import { Link } from "react-router-dom";
 
 export default function ContactUs() {
   return (
